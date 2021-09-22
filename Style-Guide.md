@@ -10,7 +10,7 @@ Models and Controllers will  be named using `UpperCamelCase`, example: `HomeCont
 
 Controller's functions and variables will be named using `lowerCamelCase`. example: `savedForm(){...}`
 
-## Authors
+### Authors
 - Miguel Fernando Ramos García - [mframosg](https://github.com/mframosg)
 - Cristian Alexis Giraldo Agudelo - [cagiraldoa](https://github.com/cagiraldoa)
 - Alejandro Fernandez Restrepo - [afernander](https://github.com/afernander)
