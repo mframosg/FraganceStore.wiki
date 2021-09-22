@@ -64,29 +64,3 @@
     Now you have access to the server at http://localhost:8000
     
     **Make sure you set the correct database connection information before running the migrations**
-
-
-
-## Project Information ℹ
-
-### Names convention 🆎
-
-The branches will be named `<author>/<short-description>`, example: `mframosg/header`.
-
-For folders and files, we use `kebab-case`, example: `app-header`, `app-footer` .
-
-Models and Controllers will  be named using `UpperCamelCase`, example: `HomeController`
-
-Controller's functions and variables will be named using `lowerCamelCase`. example: `savedForm(){...}`
-
-
-### Project Rules ❗
-
-- We will use `feature-branch`. A new branch is created for each feature and implemented in master via pull request, reviewed by the architect.
-- Views will never contain `@php` blade statement or `<?php` html tag 
-
-## Authors
-- Miguel Fernando Ramos García - [mframosg](https://github.com/mframosg)
-- Cristian Alexis Giraldo Agudelo - [cagiraldoa](https://github.com/cagiraldoa)
-- Alejandro Fernandez Restrepo - [afernander](https://github.com/afernander)
-- Daniel Alejandro Cifuentes Londoño - [daacifuentl](https://github.com/daacifuentl)
