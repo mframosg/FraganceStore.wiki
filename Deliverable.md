@@ -27,4 +27,4 @@ It is important to emphasize that the technologies to be used focus on a MySQL d
 
 # 4. Architecture diagram
 
-https://github.com/daacifuentl/git-curso/blob/master/Diagrama%20de%20arquitectura.jpg
+![](https://github.com/daacifuentl/git-curso/blob/master/Diagrama%20de%20arquitectura.jpg)
