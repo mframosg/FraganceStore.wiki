@@ -10,6 +10,8 @@
 
 - Controller's functions and variables will be named using `lowerCamelCase`. example: `savedForm(){...}`
 
+- We are working with prettier. Prettier is making all the styles for the conditionals and functions in the hole project.
+
 ### Authors
 - Miguel Fernando Ramos García - [mframosg](https://github.com/mframosg)
 - Cristian Alexis Giraldo Agudelo - [cagiraldoa](https://github.com/cagiraldoa)
