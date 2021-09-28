@@ -1,3 +1,3 @@
 # 1. Logo equipo
 
-![](https://drive.google.com/file/d/13HVS7yR_cCmFoUSHOhDvMywhJCU2ymI8/view?usp=sharing)
+![](https://github.com/daacifuentl/git-curso/blob/master/Fr.png)
