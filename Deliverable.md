@@ -1,6 +1,7 @@
 # 1. Team logo
 
 ![](https://github.com/daacifuentl/git-curso/blob/master/Fr.png)
+![](https://github.com/daacifuentl/git-curso/blob/master/pp.jfif)
 
 # 2. Definitive verbal model
 
