@@ -1,7 +1,11 @@
 # 1. Team logo
+
 Team
+
 ![](https://github.com/daacifuentl/git-curso/blob/master/pp.jfif)
+
 Store
+
 ![](https://github.com/daacifuentl/git-curso/blob/master/Fr.png)
 
 
