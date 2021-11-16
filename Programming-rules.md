@@ -42,17 +42,17 @@
 ## Conventions
 
 Para los nombres de los métodos:Cuando un objeto tiene una relación principal con varias ‘cosas’, como objetos, parámetros, etc… se usan estos nombres:
-set()
-has()
-all()
-get()
-replace()
-remove()
-clear()
-isEmpty()
-add()
-register()
-count()
-keys()
+- set()
+- has()
+- all()
+- get()
+- replace()
+- remove()
+- clear()
+- isEmpty()
+- add()
+- register()
+- count()
+- keys()
 
 
