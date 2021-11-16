@@ -15,12 +15,12 @@
 
 ## Models Rules
 
--Models have to be created following arquitecture guidelines.
--Each table will have its dedicated model.
--The attributes in the $ fillable variable must be commented out.
--You must do get and set of each attribute.
--The model name must start with a capital letter.
--The different validation controls are made in the model.
+- Models have to be created following arquitecture guidelines.
+- Each table will have its dedicated model.
+- The attributes in the $ fillable variable must be commented out.
+- You must do get and set of each attribute.
+- The model name must start with a capital letter.
+- The different validation controls are made in the model.
 
 ## Routes Rules
 - All views will have their route in web.php
