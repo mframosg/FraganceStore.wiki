@@ -41,7 +41,7 @@
 
 ## Conventions
 
-Para los nombres de los métodos:Cuando un objeto tiene una relación principal con varias ‘cosas’, como objetos, parámetros, etc… se usan estos nombres:
+For the names of the methods: When an object has a main relationship with several 'things', such as objects, parameters, etc ... these names are used:
 - set()
 - has()
 - all()
