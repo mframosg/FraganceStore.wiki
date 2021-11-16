@@ -17,6 +17,10 @@
 
 -Models have to be created following arquitecture guidelines.
 -Each table will have its dedicated model.
+-The attributes in the $ fillable variable must be commented out.
+-You must do get and set of each attribute.
+-The model name must start with a capital letter.
+-The different validation controls are made in the model.
 
 ## Routes Rules
 - All views will have their route in web.php
@@ -25,3 +29,16 @@
 ## Controllers Rules
 - Use individual functions for individual tasks
 - Use the corrects calls between views and controllers
+
+## Standards
+
+- The namespace declaration MUST be on the same line as <? Php
+
+Ex:
+  <?php namespace Curso\Http\Controllers;
+
+- The class opening brace MUST go on the same line as the class name.
+
+- Always use PHP's long opening tag <? Php. I did not use the short tag <?.
+
+
