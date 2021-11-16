@@ -40,7 +40,7 @@
 
 
 ## Conventions
-#a
+# A
 For the names of the methods: When an object has a main relationship with several 'things', such as objects, parameters, etc ... these names are used:
 - set()
 - has()
@@ -55,7 +55,7 @@ For the names of the methods: When an object has a main relationship with severa
 - count()
 - keys()
 
-#b
+# B
 
 - Use single quotes regularly and double quotes when you want to expand a variable.
 
