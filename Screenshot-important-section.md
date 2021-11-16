@@ -1,12 +1,6 @@
 1.
-![](https://github.com/daacifuentl/git-curso/blob/master/Pantallazo%201.jpeg)
-2.
-![](https://github.com/daacifuentl/git-curso/blob/master/Pantallazo%202.jpeg)
-3.
-![](https://github.com/daacifuentl/git-curso/blob/master/Pantallazo%203.jpeg)
-4.
 ![](https://github.com/daacifuentl/git-curso/blob/master/WhatsApp%20Image%202021-11-16%20at%201.36.32%20PM.jpeg)
-5.
+2.
 ![](https://github.com/daacifuentl/git-curso/blob/master/WhatsApp%20Image%202021-11-16%20at%201.37.19%20PM.jpeg)
-6.
+3.
 ![](https://github.com/daacifuentl/git-curso/blob/master/WhatsApp%20Image%202021-11-16%20at%201.36.32%20PM.jpeg)
