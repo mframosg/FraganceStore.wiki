@@ -32,10 +32,7 @@
 
 ## Standards
 
-- The namespace declaration MUST be on the same line as <? Php
-
-Ex:
-  <?php namespace Curso\Http\Controllers;
+- The namespace declaration MUST be on the same line as " <? Php "
 
 - The class opening brace MUST go on the same line as the class name.
 
