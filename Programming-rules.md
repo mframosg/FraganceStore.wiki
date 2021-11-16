@@ -39,3 +39,20 @@
 - Always use PHP's long opening tag <? Php. I did not use the short tag <?.
 
 
+## Conventions
+
+Para los nombres de los métodos:Cuando un objeto tiene una relación principal con varias ‘cosas’, como objetos, parámetros, etc… se usan estos nombres:
+set()
+has()
+all()
+get()
+replace()
+remove()
+clear()
+isEmpty()
+add()
+register()
+count()
+keys()
+
+
